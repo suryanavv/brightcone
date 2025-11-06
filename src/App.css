@@ -1,28 +1,5 @@
 @import "tailwindcss";
 
-/* Soft gradient blobs behind the hero */
-.bg-blob-left {
-  position: absolute;
-  left: -10rem;
-  top: 10rem;
-  width: 45rem;
-  height: 45rem;
-  background: radial-gradient(closest-side, rgba(16, 185, 129, 0.25), rgba(16, 185, 129, 0) 70%);
-  filter: blur(4px);
-  pointer-events: none;
-}
-
-.bg-blob-right {
-  position: absolute;
-  right: -1rem;
-  top: 1rem;
-  width: 50rem;
-  height: 50rem;
-  background: radial-gradient(closest-side, rgba(244, 114, 182, 0.2), rgba(244, 114, 182, 0) 70%);
-  filter: blur(4px);
-  pointer-events: none;
-}
-
 /* Subtle drop shadow similar to the screenshot */
 .shadow-soft {
   box-shadow: 0 8px 24px rgba(2, 6, 23, 0.1), 0 2px 6px rgba(2, 6, 23, 0.06);
@@ -30,8 +7,13 @@
 
 /* Gentle floating animation for avatars */
 @keyframes floatSlow {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
 }
 
 .float-slow {
@@ -39,8 +21,12 @@
 }
 
 /* Tilted cards */
-.tilt-left { transform: rotate(-8deg); }
-.tilt-right { transform: rotate(8deg); }
+.tilt-left {
+  transform: rotate(-8deg);
+}
+.tilt-right {
+  transform: rotate(8deg);
+}
 
 /* Glass card for chart */
 .glass-card {
